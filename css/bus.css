@@ -1,0 +1,1 @@
+.bus-lanes{display:grid;gap:14px}.bus-lane{display:grid;grid-template-columns:90px 1fr 90px;align-items:center;gap:12px;font:10px var(--mono);color:var(--muted)}.bus-wire{height:2px;background:linear-gradient(90deg,#438cf4,#a375ff);position:relative}.bus-wire:after{content:"";position:absolute;right:0;top:-4px;border:5px solid transparent;border-left-color:#a375ff}

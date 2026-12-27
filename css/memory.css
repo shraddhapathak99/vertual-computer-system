@@ -1,0 +1,1 @@
+.memory-grid{display:grid;grid-template-columns:repeat(8,minmax(50px,1fr));gap:5px}.memory-cell{background:#0b1220;border:1px solid #202c42;border-radius:5px;padding:7px 4px;text-align:center;font:9px var(--mono);color:#a9b9d5}.memory-cell span{display:block;color:#66748d;margin-bottom:4px}.memory-cell.filled{border-color:#354e78;color:#91bcff}

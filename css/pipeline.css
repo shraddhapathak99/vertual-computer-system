@@ -1,0 +1,1 @@
+.pipeline-stages{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}.pipeline-stage{border:1px solid #2b3853;background:#0c1423;border-radius:8px;padding:13px 8px;text-align:center}.pipeline-stage b{display:block;color:#9fc4ff;font:10px var(--mono)}.pipeline-stage small{display:block;margin-top:7px;color:var(--muted);font-size:9px}

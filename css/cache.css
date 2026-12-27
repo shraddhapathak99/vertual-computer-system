@@ -1,0 +1,1 @@
+.cache-line{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.cache-block{height:45px;background:#0b1220;border:1px solid #26334c;border-radius:6px;padding:7px;font:9px var(--mono);color:var(--muted)}.cache-block.valid{border-color:#346a65;color:#73dfb3}.cache-hit{color:var(--green)}.cache-miss{color:#ffbd6e}

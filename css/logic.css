@@ -1,0 +1,1 @@
+.gate-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.gate-card{text-align:center;border:1px solid var(--border);background:#0d1524;padding:15px;border-radius:8px}.gate-card b{color:#9fc4ff;font:12px var(--mono)}.gate-card output{display:block;margin-top:10px;color:var(--green);font:20px var(--mono)}

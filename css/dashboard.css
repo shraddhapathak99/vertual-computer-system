@@ -1,0 +1,1 @@
+.dashboard-grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(270px,.9fr);gap:15px}.stat-card{position:relative;overflow:hidden}.stat-card:after{content:"";position:absolute;width:90px;height:90px;right:-30px;bottom:-40px;border-radius:50%;background:#397eff1b}.stat-icon{color:var(--blue);font-size:17px}.stat-delta{color:var(--green);font-size:9px}

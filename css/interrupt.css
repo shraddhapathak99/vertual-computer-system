@@ -1,0 +1,1 @@
+.interrupt-vector{display:flex;align-items:center;gap:10px;padding:10px;border-bottom:1px solid var(--border);font:10px var(--mono)}.interrupt-vector:last-child{border:0}.interrupt-dot{height:7px;width:7px;border-radius:50%;background:#53617a}.interrupt-dot.pending{background:#ffc36b;box-shadow:0 0 10px #ffc36b}
